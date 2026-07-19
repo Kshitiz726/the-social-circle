@@ -18,3 +18,7 @@ tsc/
 Business/
 *.zip
 guidelin.pdf
+
+# Internal working files (not part of the deployed website)
+Social Circle Website changes.pdf
+pdf_content.txt

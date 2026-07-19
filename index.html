@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Social Circle | Premium Digital Marketing</title>
-    <link rel="icon" type="image/jpeg" href="tab.jpg">
+    <link rel="icon" type="image/png" href="tab.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -38,9 +38,9 @@
 
             <!-- Central Links -->
             <div class="nav-links-group">
-                <a href="#testimonials" class="nav-link-item">Testimonials</a>
+                <a href="#case-studies" class="nav-link-item">Case Studies</a>
+                <a href="#about" class="nav-link-item">About Us</a>
                 <a href="#disciplines" class="nav-link-item">Services</a>
-                <a href="#faq" class="nav-link-item">FAQs</a>
             </div>
 
             <!-- Mobile Menu Toggle -->
@@ -49,100 +49,326 @@
             </div>
 
             <!-- CTA Button -->
-            <a href="#contact" class="nav-cta-btn">Mail Us</a>
+            <a href="#contact" class="nav-cta-btn">Book Your Strategy Call</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <!-- Hero Section -->
     <section class="hero flex flex-center">
-        <!-- Canvas for Particle Animation -->
-        <canvas id="hero-canvas"></canvas>
+        <!-- Background Video -->
+        <div class="hero-video-bg">
+            <video autoplay loop muted playsinline>
+                <source src="assets/videos/home_page.mp4" type="video/mp4">
+            </video>
+            <div class="hero-video-overlay"></div>
+        </div>
 
         <div class="container hero-content">
-            <div class="hero-trust-widget reveal">
-                <div class="trust-avatars">
-                    <img src="assets/brands/bjb.jpg" alt="Brand">
-                    <img src="assets/brands/chai_and_chapati.jpg" alt="Brand">
-                    <img src="assets/brands/crispies.jpg" alt="Brand">
-                    <img src="assets/brands/muncheez.jpg" alt="Brand">
-                    <img src="assets/brands/vu.jpg" alt="Brand">
-                    <img src="assets/brands/rolex.jpg" alt="Brand">
-                </div>
-                <div class="trust-info">
-                    <div class="trust-stars">
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                    </div>
-                    <p class="trust-text">Trusted by 20+ brands & businesses</p>
-                </div>
-            </div>
-
             <h1 class="reveal">We Build Brands<br>That <span style="font-style: italic;">Stand Out.</span></h1>
-            <p class="reveal">The Social Circle is a premium digital marketing agency specializing in content creation,
-                influencer networking, and end-to-end social media management.</p>
+            <p class="reveal">The Social Circle is a London-based creative agency helping ambitious brands grow through
+                strategic content, paid media and culturally relevant storytelling.</p>
 
             <div class="flex flex-center reveal" style="gap: 1.5rem; margin-top: 3rem;">
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=admin@thesocialcircle.io&su=Deal%20Proposal&body=Hello%2C%0A%0A%5BYour%20Message%20to%20us%5D%0A%0ABest%20regards%2C%0AYour%20Name%0ACompany%20Name%0A%F0%9F%93%9E%20%2B44%20%5BPhone%20Number%5D%0A%F0%9F%93%A7email%40gmail.com"
-                    target="_blank" class="btn btn-primary">
-                    <ion-icon name="mail" style="margin-right: 0.5rem"></ion-icon>
-                    Mail Now
+                <a href="#contact" class="btn btn-primary">
+                    <ion-icon name="calendar-outline" style="margin-right: 0.5rem"></ion-icon>
+                    Book a Strategy Call
                 </a>
-                <a href="#services" class="btn btn-glass">Explore Services</a>
             </div>
 
 
         </div>
     </section>
 
-    <!-- Social Proof Section -->
+    <!-- Social Proof / Client Logos Section -->
     <section class="section-sm" id="social-proof">
-        <div class="container">
-            <!-- Part 1: Brands -->
-            <p class="social-proof-header">You're in good hands:</p>
-            <div class="marquee-container reveal">
-                <div class="marquee-track">
-                    <!-- Set 1 -->
-                    <img src="assets/brands/lamborghini.jpg" alt="Lamborghini" class="brand-logo">
-                    <img src="assets/brands/rolex.jpg" alt="Rolex" class="brand-logo">
-                    <img src="assets/brands/seriderm.jpg" alt="Seriderm" class="brand-logo">
-                    <img src="assets/brands/inmode.jpg" alt="InMode" class="brand-logo">
-                    <img src="assets/brands/bjb.jpg" alt="BJB" class="brand-logo">
-                    <img src="assets/brands/chai_and_chapati.jpg" alt="Chai and Chapati" class="brand-logo">
-                    <img src="assets/brands/crispies.jpg" alt="Crispies" class="brand-logo">
-                    <img src="assets/brands/muncheez.jpg" alt="Muncheez" class="brand-logo">
-                    <img src="assets/brands/vu.jpg" alt="VU" class="brand-logo">
-                    <img src="assets/brands/tony_pizza.jpg" alt="Tony Pizza" class="brand-logo">
-                    <img src="assets/brands/nova.jpg" alt="Nova" class="brand-logo">
-                    <img src="assets/brands/pure_muscles_gym.jpg" alt="Pure Muscles Gym" class="brand-logo">
-                    <img src="assets/brands/five_cafe.jpg" alt="Five Cafe" class="brand-logo">
-                    <img src="assets/brands/nexgen_protection.jpg" alt="Nexgen Protection" class="brand-logo">
-                    <img src="assets/brands/netflix.jpg" alt="Netflix" class="brand-logo">
+        <div class="container" style="text-align: center;">
+            <p class="social-proof-header">Trusted by Industry Leaders</p>
+        </div>
 
-                    <!-- Set 2 (Duplicate for smooth loop) -->
-                    <img src="assets/brands/lamborghini.jpg" alt="Lamborghini" class="brand-logo">
-                    <img src="assets/brands/rolex.jpg" alt="Rolex" class="brand-logo">
-                    <img src="assets/brands/seriderm.jpg" alt="Seriderm" class="brand-logo">
-                    <img src="assets/brands/inmode.jpg" alt="InMode" class="brand-logo">
-                    <img src="assets/brands/bjb.jpg" alt="BJB" class="brand-logo">
-                    <img src="assets/brands/chai_and_chapati.jpg" alt="Chai and Chapati" class="brand-logo">
-                    <img src="assets/brands/crispies.jpg" alt="Crispies" class="brand-logo">
-                    <img src="assets/brands/muncheez.jpg" alt="Muncheez" class="brand-logo">
-                    <img src="assets/brands/vu.jpg" alt="VU" class="brand-logo">
-                    <img src="assets/brands/tony_pizza.jpg" alt="Tony Pizza" class="brand-logo">
-                    <img src="assets/brands/nova.jpg" alt="Nova" class="brand-logo">
-                    <img src="assets/brands/pure_muscles_gym.jpg" alt="Pure Muscles Gym" class="brand-logo">
-                    <img src="assets/brands/five_cafe.jpg" alt="Five Cafe" class="brand-logo">
-                    <img src="assets/brands/nexgen_protection.jpg" alt="Nexgen Protection" class="brand-logo">
-                    <img src="assets/brands/netflix.jpg" alt="Netflix" class="brand-logo">
+        <!-- Row 1: scrolls left -->
+        <div class="logo-marquee-wrapper">
+            <div class="logo-marquee-track">
+                <div class="logo-marquee-inner">
+                    <img src="assets/brands/bjb.jpg" alt="Big Juicy Burgers" class="marquee-logo">
+                    <img src="assets/brands/crispies.jpg" alt="Crispies" class="marquee-logo">
+                    <img src="assets/brands/muncheez.jpg" alt="Muncheez" class="marquee-logo">
+                    <img src="assets/brands/vu.jpg" alt="Vu Lounge" class="marquee-logo">
+                    <img src="assets/brands/nexgen_protection.jpg" alt="NexGen Protection" class="marquee-logo">
+                    <img src="assets/brands/nova.jpg" alt="Nova" class="marquee-logo">
+                    <img src="assets/brands/pure_muscles_gym.jpg" alt="Pure Muscles Gym" class="marquee-logo">
+                    <img src="assets/brands/five_cafe.jpg" alt="Five Cafe" class="marquee-logo">
+                    <img src="assets/brands/tony_pizza.jpg" alt="Tony's Pizza" class="marquee-logo">
+                    <img src="assets/brands/seriderm.jpg" alt="Seriderm" class="marquee-logo">
+                    <img src="assets/brands/chai_and_chapati.jpg" alt="Chai & Chapati" class="marquee-logo">
+                    <img src="assets/brands/inmode.jpg" alt="InMode" class="marquee-logo">
+                </div>
+                <!-- Duplicate for seamless loop -->
+                <div class="logo-marquee-inner" aria-hidden="true">
+                    <img src="assets/brands/bjb.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/crispies.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/muncheez.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/vu.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/nexgen_protection.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/nova.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/pure_muscles_gym.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/five_cafe.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/tony_pizza.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/seriderm.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/chai_and_chapati.jpg" alt="" class="marquee-logo">
+                    <img src="assets/brands/inmode.jpg" alt="" class="marquee-logo">
                 </div>
             </div>
+        </div>
+    </section>
 
-            <!-- Part 2:  s -->
-            <!-- Part 2: Influencers -->
+
+    <!-- Case Studies Section -->
+    <section class="case-studies-section" id="case-studies">
+        <div class="container">
+            <div class="cs-header reveal">
+                <span class="comparison-pill">Case Studies</span>
+                <h2 class="comparison-title-large" style="margin-top: 1.5rem;">Real <em
+                        style="font-style:italic; background: var(--gradient-main); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Brands.</em>
+                    Real Results.</h2>
+                <p class="cs-subheading">A look inside the work we've done and the growth we've delivered.</p>
+            </div>
+
+            <div class="cs-accordion" id="case-study-pile">
+                <!-- Case Study 1: Big Juicy Burgers -->
+                <article class="cs-accordion-card active">
+                    <div class="cs-accordion-content">
+                        <div class="cs-card-top">
+                            <div class="cs-brand-info">
+                                <img src="assets/brands/bjb.jpg" alt="Big Juicy Burgers" class="cs-brand-logo">
+                                <div>
+                                    <h3 class="cs-brand-name">Big Juicy Burgers</h3>
+                                    <span class="cs-industry">Food & Hospitality</span>
+                                </div>
+                            </div>
+                            <span class="cs-tag">Content + Social</span>
+                        </div>
+
+                        <p class="cs-summary">
+                            BJB came to us with zero social media presence and a brand that deserved to go viral. We
+                            built
+                            their entire digital identity from the ground up, from cinematic Reels to a full-funnel
+                            content
+                            strategy.
+                        </p>
+
+                        <div class="cs-results">
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">4.2M+</span>
+                                <span class="cs-stat-label">Total Reach</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">380%</span>
+                                <span class="cs-stat-label">Engagement Growth</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">3 mo.</span>
+                                <span class="cs-stat-label">Time to Results</span>
+                            </div>
+                        </div>
+
+                        <blockquote class="cs-quote">
+                            <ion-icon name="chatbubble-ellipses-outline" class="cs-quote-icon"></ion-icon>
+                            <p>"Big Juicy Burgers is all over the feed now! Anj Baig knows exactly how to make food go
+                                viral."</p>
+                            <cite>Imran Iqbal, Founder @ Big Juicy Burgers</cite>
+                        </blockquote>
+                    </div>
+                    <div class="cs-accordion-title">Big Juicy Burgers</div>
+                </article>
+
+                <!-- Case Study 2: Nova -->
+                <article class="cs-accordion-card">
+                    <div class="cs-accordion-content">
+                        <div class="cs-card-top">
+                            <div class="cs-brand-info">
+                                <img src="assets/brands/nova.jpg" alt="Nova" class="cs-brand-logo">
+                                <div>
+                                    <h3 class="cs-brand-name">Nova</h3>
+                                    <span class="cs-industry">Hospitality & Events</span>
+                                </div>
+                            </div>
+                            <span class="cs-tag">Brand Strategy</span>
+                        </div>
+
+                        <p class="cs-summary">
+                            Nova needed a brand overhaul to compete in a saturated London market. We repositioned their
+                            identity, rebuilt their content pipeline, and launched a paid media campaign that drove
+                            record
+                            footfall.
+                        </p>
+
+                        <div class="cs-results">
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">210%</span>
+                                <span class="cs-stat-label">Follower Growth</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">£18k</span>
+                                <span class="cs-stat-label">Revenue Attributed</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">6 mo.</span>
+                                <span class="cs-stat-label">Campaign Duration</span>
+                            </div>
+                        </div>
+
+                        <blockquote class="cs-quote">
+                            <ion-icon name="chatbubble-ellipses-outline" class="cs-quote-icon"></ion-icon>
+                            <p>"Anj and The Social Circle have completely revamped our brand presence. The results speak
+                                for themselves."</p>
+                            <cite>Hemat Bavary, Director @ Nova</cite>
+                        </blockquote>
+                    </div>
+                    <div class="cs-accordion-title">Nova</div>
+                </article>
+
+                <!-- Case Study 3: Vu Lounge -->
+                <article class="cs-accordion-card">
+                    <div class="cs-accordion-content">
+                        <div class="cs-card-top">
+                            <div class="cs-brand-info">
+                                <img src="assets/brands/vu.jpg" alt="Vu Lounge" class="cs-brand-logo">
+                                <div>
+                                    <h3 class="cs-brand-name">Vu Lounge</h3>
+                                    <span class="cs-industry">Luxury Venues</span>
+                                </div>
+                            </div>
+                            <span class="cs-tag">Paid Media + SMM</span>
+                        </div>
+
+                        <p class="cs-summary">
+                            A premium venue with a premium problem: they weren't reaching the right audience. We
+                            deployed a
+                            hyper-targeted paid media strategy on Meta combined with cinematic social content that
+                            elevated
+                            the brand's status.
+                        </p>
+
+                        <div class="cs-results">
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">5x</span>
+                                <span class="cs-stat-label">Ad ROAS</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">90%</span>
+                                <span class="cs-stat-label">Booking Increase</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">£12k</span>
+                                <span class="cs-stat-label">Spend Managed</span>
+                            </div>
+                        </div>
+
+                        <blockquote class="cs-quote">
+                            <ion-icon name="chatbubble-ellipses-outline" class="cs-quote-icon"></ion-icon>
+                            <p>"Professional, creative, and results-driven. Our lounge has never been busier thanks to
+                                their incredible social strategies."</p>
+                            <cite>Hemat Bavary, Owner @ Vu Lounge</cite>
+                        </blockquote>
+                    </div>
+                    <div class="cs-accordion-title">Vu Lounge</div>
+                </article>
+
+                <!-- Case Study 4: NexGen Protection -->
+                <article class="cs-accordion-card">
+                    <div class="cs-accordion-content">
+                        <div class="cs-card-top">
+                            <div class="cs-brand-info">
+                                <img src="assets/brands/nexgen_protection.jpg" alt="NexGen Protection"
+                                    class="cs-brand-logo">
+                                <div>
+                                    <h3 class="cs-brand-name">NexGen Protection</h3>
+                                    <span class="cs-industry">Security & B2B</span>
+                                </div>
+                            </div>
+                            <span class="cs-tag">Influencer + Content</span>
+                        </div>
+
+                        <p class="cs-summary">
+                            NexGen needed to build trust in a niche B2B market. We crafted authoritative long-form
+                            content,
+                            brokered influencer partnerships in the security space, and ran targeted LinkedIn and Meta
+                            campaigns.
+                        </p>
+
+                        <div class="cs-results">
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">3.1M+</span>
+                                <span class="cs-stat-label">Campaign Reach</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">40+</span>
+                                <span class="cs-stat-label">New B2B Leads</span>
+                            </div>
+                            <div class="cs-stat">
+                                <span class="cs-stat-num">6 mo.</span>
+                                <span class="cs-stat-label">Retainer</span>
+                            </div>
+                        </div>
+
+                        <blockquote class="cs-quote">
+                            <ion-icon name="chatbubble-ellipses-outline" class="cs-quote-icon"></ion-icon>
+                            <p>"Our digital footprint has expanded massively. NexGen is now reaching exactly who we want
+                                thanks to Anj."</p>
+                            <cite>Aman, CEO @ NexGen Protection</cite>
+                        </blockquote>
+                    </div>
+                    <div class="cs-accordion-title">NexGen Protection</div>
+                </article>
+            </div><!-- end .cs-grid -->
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="f7-section" id="about" style="background-color: var(--f7-black); color: var(--f7-white);">
+        <div class="container">
+            <span class="f7-label" style="color: var(--f7-blue);">About The Social Circle</span>
+            <h2 class="f7-h2" style="color: #fff; margin-top: 1rem; max-width: 900px;">About The <em>Social Circle</em>
+            </h2>
+
+            <div class="f7-grid" style="margin-top: 4rem;">
+                <div style="grid-column: span 6;">
+                    <p style="font-size: 1.2rem; color: rgba(255,255,255,0.8); line-height: 1.8; font-weight: 300;">
+                        The Social Circle is a London-based creative agency built for ambitious brands ready to scale.
+                        We don't just produce content. We build positioning, presence and influence.
+                    </p>
+                    <p
+                        style="font-size: 1.2rem; color: rgba(255,255,255,0.7); line-height: 1.8; font-weight: 300; margin-top: 1.5rem;">
+                        Founded in 2022 on the belief that attention alone isn't enough, we focus on strategy first,
+                        combining high-performance content, paid media and culturally relevant storytelling to turn
+                        visibility into measurable growth.
+                    </p>
+                    <p
+                        style="font-size: 1.2rem; color: rgba(255,255,255,0.7); line-height: 1.8; font-weight: 300; margin-top: 1.5rem;">
+                        From hospitality and fitness to security, property and luxury venues, we partner with brands
+                        that
+                        want to lead their industry, not follow it.
+                    </p>
+                </div>
+                <div style="grid-column: span 6; border-left: 1px solid rgba(255,255,255,0.1); padding-left: 3rem;">
+                    <h3 style="font-size: 1.5rem; color: var(--f7-peach); margin-bottom: 1.5rem;">The Vision</h3>
+                    <p style="font-size: 1.2rem; color: rgba(255,255,255,0.8); line-height: 1.8; font-weight: 300;">
+                        The Social Circle was built to redefine how modern brands grow online. Not through shortcuts.
+                        Not through empty virality. But through strategy, storytelling and sustained execution.
+                    </p>
+                    <p
+                        style="font-size: 1.2rem; color: rgba(255,255,255,0.7); line-height: 1.8; font-weight: 300; margin-top: 1.5rem;">
+                        If you're ready to scale with intention, we're ready to build with you.
+                    </p>
+                    <div style="margin-top: 2.5rem;">
+                        <a href="#contact" class="btn btn-primary">
+                            <ion-icon name="calendar-outline" style="margin-right: 0.5rem"></ion-icon>
+                            Book a Strategy Call
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -165,17 +391,17 @@
                 <div class="services_title_stack">
                     <div class="services_title_item">
                         <div class="services_title_second_outer">
-                            <h2 class="f7-h2" style="margin: 0;">We believe in brands that are</h2>
+                            <h2 class="f7-h2" style="margin: 0;">We build brands that are</h2>
                         </div>
                     </div>
                     <div class="services_title_item">
                         <div class="services_title_second_outer">
-                            <h2 class="f7-h2" style="margin: 0; color: var(--f7-blue);">deeply <em>integrated</em></h2>
+                            <h2 class="f7-h2" style="margin: 0; color: var(--f7-blue);">deeply <em>embedded</em></h2>
                         </div>
                     </div>
                     <div class="services_title_item">
                         <div class="services_title_second_outer">
-                            <h2 class="f7-h2" style="margin: 0;">and culturally <em>relevant</em>.</h2>
+                            <h2 class="f7-h2" style="margin: 0;">in culture and built for <em>influence</em>.</h2>
                         </div>
                     </div>
                 </div>
@@ -183,16 +409,16 @@
                 <div class="f7-grid" style="margin-top: 6rem; position: relative; z-index: 2;">
                     <div style="grid-column: span 6;">
                         <p style="font-size: 1.25rem; color: var(--text-muted); line-height: 1.6; font-weight: 300;">
-                            The Social Circle was born from a simple observation: most "digital marketing" is just
-                            noise. We
-                            don't just post content; we engineer influence.
+                            The Social Circle is a London-based creative agency built for ambitious brands ready to
+                            scale.
+                            We don't just produce content. We build positioning, presence and influence.
                         </p>
                     </div>
                     <div style="grid-column: span 6;">
                         <p style="font-size: 1.25rem; color: var(--text-muted); line-height: 1.6; font-weight: 300;">
-                            By combining cinema-grade production with data-driven strategy and direct influencer access,
-                            we
-                            bridge the gap between attention and conversion.
+                            Founded in 2022 on the belief that attention alone isn't enough, we focus on strategy first
+                            combining high-performance content, paid media and culturally relevant storytelling to turn
+                            visibility into measurable growth.
                         </p>
                     </div>
                 </div>
@@ -219,108 +445,79 @@
                 <div class="f7-grid">
                     <div style="grid-column: span 4;">
                         <div class="f7-stat-num"><span id="stat-reach">0</span>M+</div>
-                        <div class="f7-label" style="color: rgba(255,255,255,0.7); margin-bottom: 0;">Total Network
-                            Reach</div>
+                        <div class="f7-label" style="color: rgba(255,255,255,0.7); margin-bottom: 0;">Cumulative
+                            Campaign Reach</div>
                     </div>
                     <div style="grid-column: span 4;">
-                        <div class="f7-stat-num"><span id="stat-partners">0</span>+</div>
-                        <div class="f7-label" style="color: rgba(255,255,255,0.7); margin-bottom: 0;">Global
-                            Partners
-                        </div>
+                        <div class="f7-stat-num"><span id="stat-partners">0</span>%</div>
+                        <div class="f7-label" style="color: rgba(255,255,255,0.7); margin-bottom: 0;">Average Engagement
+                            Growth</div>
                     </div>
                     <div style="grid-column: span 4;">
-                        <div class="f7-stat-num"><span id="stat-lift">0</span>%</div>
-                        <div class="f7-label" style="color: rgba(255,255,255,0.7); margin-bottom: 0;">Avg.
-                            Engagement
-                            Lift
+                        <div class="f7-stat-num">£<span id="stat-lift">0</span>k+</div>
+                        <div class="f7-label" style="color: rgba(255,255,255,0.7); margin-bottom: 0;">Paid Media Managed
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Section: The Process -->
-        <section class="f7-section f7-stack-card" id="process"
-            style="background-color: var(--f7-black); color: var(--f7-white); z-index: 3;">
-
-            <!-- Cinematic Video Background -->
-            <div class="cinematic-video-bg">
-                <video autoplay loop muted playsinline poster="assets/videos/poster-process.jpg">
-                    <source src="assets/videos/aston.mp4" type="video/mp4">
-                </video>
-                <div class="video-overlay-gradient"></div>
-            </div>
-
-            <div class="container" style="position: relative; z-index: 2;">
-                <span class="f7-label">Our Journey</span>
-                <h2 class="f7-h2">Three steps to <em>scale</em>.</h2>
-
-                <div class="f7-grid">
-                    <div class="f7-list-item"
-                        style="grid-column: span 4; flex-direction: column; align-items: flex-start; gap: 1rem; backdrop-filter: blur(10px); background: rgba(0,0,0,0.4); padding: 2rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
-                        <span class="f7-list-num">01 / DISCOVERY</span>
-                        <div class="f7-list-text">
-                            <h3 style="font-size: 1.2rem;">Strategy Phase</h3>
-                            <p style="color: rgba(255,255,255,0.8);">We audit your brand, identify key opportunities,
-                                and map out a viral roadmap tailored to your specific goals.</p>
-                        </div>
-                    </div>
-                    <div class="f7-list-item"
-                        style="grid-column: span 4; flex-direction: column; align-items: flex-start; gap: 1rem; backdrop-filter: blur(10px); background: rgba(0,0,0,0.4); padding: 2rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
-                        <span class="f7-list-num">02 / CRAFT</span>
-                        <div class="f7-list-text">
-                            <h3 style="font-size: 1.2rem;">Execution Phase</h3>
-                            <p style="color: rgba(255,255,255,0.8);">Our production team brings the vision to life with
-                                cinema-grade visuals and high-retention editing.</p>
-                        </div>
-                    </div>
-                    <div class="f7-list-item"
-                        style="grid-column: span 4; flex-direction: column; align-items: flex-start; gap: 1rem; backdrop-filter: blur(10px); background: rgba(0,0,0,0.4); padding: 2rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
-                        <span class="f7-list-num">03 / SCALE</span>
-                        <div class="f7-list-text">
-                            <h3 style="font-size: 1.2rem;">Growth Phase</h3>
-                            <p style="color: rgba(255,255,255,0.8);">We leverage our influencer network and data-driven
-                                management to propel your brand into the cultural zeitgeist.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </div>
 
-    <!-- Section: The Disciplines (Arc Experience) -->
-    <section class="f7-arc-section" id="disciplines">
-        <div class="f7-arc-sticky-wrapper" style="position: sticky; overflow: hidden;">
+    <!-- Section: The Disciplines (Cinematic Hover Experience) -->
+    <section class="f7-arc-section" id="disciplines" style="background-color: var(--f7-black);">
+        <div class="f7-arc-sticky-wrapper">
 
+            <!-- Dynamic Background Glow -->
+            <div class="discipline-bg-glow"></div>
 
+            <div class="container f7-arc-container" style="position: relative; z-index: 2; width: 100%;">
 
-            <div class="f7-arc-container" style="position: relative; z-index: 2;">
-                <div class="f7-arc-left">
-                    <span class="f7-label" style="color: var(--f7-blue);">The Ecosystem</span>
-                    <h2 class="f7-h2" style="color: #fff; margin-top: 1rem;">What we do <em>best</em>.</h2>
-                    <p class="f7-arc-intro">
-                        We help talented people at brilliant brands solve problems through every discipline you can
-                        imagine.
-                    </p>
-                </div>
-
-                <div class="f7-arc-right">
-                    <div class="arc-content" id="arc-items">
-                        <div class="discipline-item">Strategy</div>
-                        <div class="discipline-item">•</div>
-                        <div class="discipline-item">Advertising</div>
-                        <div class="discipline-item">•</div>
-                        <div class="discipline-item">Social</div>
-                        <div class="discipline-item">•</div>
-                        <div class="discipline-item">Branding</div>
-                        <div class="discipline-item">•</div>
-                        <div class="discipline-item">Digital</div>
-                        <div class="discipline-item">•</div>
-                        <div class="discipline-item">Experience</div>
-                        <div class="discipline-item">•</div>
-                        <div class="discipline-item">Innovation</div>
+                <!-- Left Side: Content Reveal area -->
+                <div class="discipline-content-area f7-arc-left">
+                    <span class="f7-label" style="color: var(--f7-blue); margin-bottom: 2rem; display: block;">The
+                        Ecosystem</span>
+                    <div id="service-desc-display" class="service-desc-display">
+                        <h2 class="f7-h2" style="color: #fff; line-height: 1.1;">What we do <br><em>best</em>.</h2>
+                        <p class="f7-arc-intro" style="margin-top: 1.5rem;">
+                            We build structured digital ecosystems designed to drive reach, engagement and revenue.
+                            Every
+                            service we offer supports long-term brand growth, not short-term attention.
+                        </p>
                     </div>
                 </div>
+
+                <!-- Right Side: Big Interactive Titles -->
+                <div class="discipline-list-area f7-arc-right">
+                    <div class="services-cinematic-list" id="services-list">
+                        <div class="service-cine-item" data-index="0" data-title="Brand & Digital Strategy"
+                            data-desc="Growth without strategy is noise. We begin by defining your positioning, audience and digital roadmap. This includes competitor analysis, content direction, platform strategy and performance planning. Before we create anything, we make sure it has purpose.">
+                            <span class="sc-num">01</span>
+                            <h3>Strategy</h3>
+                        </div>
+                        <div class="service-cine-item" data-index="1" data-title="Content Production"
+                            data-desc="Content is only powerful when it’s intentional. We produce cinematic content designed for modern attention spans, from short-form video and reels to branded campaigns and storytelling series. Everything is created with conversion and engagement in mind.">
+                            <span class="sc-num">02</span>
+                            <h3>Content</h3>
+                        </div>
+                        <div class="service-cine-item" data-index="2" data-title="Social Media Management"
+                            data-desc="Consistency builds authority in today's social market. We manage your platforms end-to-end, ensuring your content, captions and community engagement align with your wider growth strategy. <br><br>From content calendars to daily execution, we handle the structure so you can focus on the business.">
+                            <span class="sc-num">03</span>
+                            <h3>Social</h3>
+                        </div>
+                        <div class="service-cine-item" data-index="3" data-title="Paid Media & Growth"
+                            data-desc="Organic builds presence. Paid builds scale. We design and manage targeted advertising campaigns across Meta, TikTok and Google to amplify results and generate measurable returns.">
+                            <span class="sc-num">04</span>
+                            <h3>Paid Media</h3>
+                        </div>
+                        <div class="service-cine-item" data-index="4" data-title="Influencer Marketing"
+                            data-desc="Influence drives modern buying decisions. We identify and collaborate with creators who align with your brand values and audience, ensuring partnerships feel authentic and commercially effective. <br><br>From campaign planning to creator coordination and performance tracking, we manage the entire process.">
+                            <span class="sc-num">05</span>
+                            <h3>Influencer</h3>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
@@ -444,7 +641,7 @@
                                     <h3 style="color: var(--f7-white); font-size: 2rem;">Strategic Roadmap</h3>
                                     <p style="color: var(--text-muted); font-size: 1.1rem;">We build cross-platform
                                         strategies that don't
-                                        just follow trends—they set them. Targeted growth, calculated impact.</p>
+                                        just follow trends. They set them. Targeted growth, calculated impact.</p>
                                 </div>
                             </div>
                             <div class="f7-list-item" style="border-top-color: rgba(255,255,255,0.1); padding: 3rem 0;">
@@ -481,8 +678,8 @@
         <div class="container">
             <div class="comparison-header-container" style="text-align: center; margin-bottom: 4rem;">
                 <span class="comparison-pill">Comparison</span>
-                <h2 class="comparison-title-large reveal">But, why would you want to work <br><span
-                        class="with-us-highlight">with us?</span></h2>
+                <h2 class="comparison-title-large reveal">Why Leading Brands <br><span class="with-us-highlight">Choose
+                        Us</span></h2>
             </div>
 
             <div class="comparison-grid reveal">
@@ -492,23 +689,23 @@
                     <ul class="comparison-list negative">
                         <li>
                             <ion-icon name="close-circle-outline"></ion-icon>
-                            <span>Slow communication</span>
+                            <span>Reactive communication</span>
                         </li>
                         <li>
                             <ion-icon name="close-circle-outline"></ion-icon>
-                            <span>Single channel approach</span>
+                            <span>Platform-limited strategy</span>
                         </li>
                         <li>
                             <ion-icon name="close-circle-outline"></ion-icon>
-                            <span>Outdated growth strategies</span>
+                            <span>Trend-led, not data-led growth</span>
                         </li>
                         <li>
                             <ion-icon name="close-circle-outline"></ion-icon>
-                            <span>Lack of industry research</span>
+                            <span>Surface-level industry insight</span>
                         </li>
                         <li>
                             <ion-icon name="close-circle-outline"></ion-icon>
-                            <span>Outsourced to mediocre talent</span>
+                            <span>Fragmented delivery teams</span>
                         </li>
                     </ul>
                 </div>
@@ -521,23 +718,23 @@
                     <ul class="comparison-list positive">
                         <li>
                             <ion-icon name="checkmark-circle"></ion-icon>
-                            <span>Constant, proactive communication</span>
+                            <span>Proven campaign performance</span>
                         </li>
                         <li>
                             <ion-icon name="checkmark-circle"></ion-icon>
-                            <span>Omni-channel approach</span>
+                            <span>Data-driven execution</span>
                         </li>
                         <li>
                             <ion-icon name="checkmark-circle"></ion-icon>
-                            <span>Tailored best-fit solutions</span>
+                            <span>Integrated growth systems</span>
                         </li>
                         <li>
                             <ion-icon name="checkmark-circle"></ion-icon>
-                            <span>Provides industry specific expertise</span>
+                            <span>Performance-focused strategy</span>
                         </li>
                         <li>
                             <ion-icon name="checkmark-circle"></ion-icon>
-                            <span>Experts with 4+ years of experience</span>
+                            <span>In-house creative &amp; strategic team</span>
                         </li>
                     </ul>
                 </div>
@@ -561,7 +758,7 @@
                 <div class="testimonial-column">
                     <!-- Set 1 -->
                     <div class="testimonial-card">
-                        <p class="testimonial-text">"Anj and The Social Circle have completely revoked our brand
+                        <p class="testimonial-text">"Anj and The Social Circle have completely revamped our brand
                             presence. The results speak for themselves. Highly recommended!"</p>
                         <div class="testimonial-author">
                             <img src="assets/brands/nova.jpg" alt="Hemat Bavary" class="author-img">
@@ -575,9 +772,9 @@
                         <p class="testimonial-text">"Professional, creative, and results-driven. Our lounge has never
                             been busier thanks to their incredible social strategies."</p>
                         <div class="testimonial-author">
-                            <img src="assets/brands/vu.jpg" alt="Hekmat Bavary" class="author-img">
+                            <img src="assets/brands/vu.jpg" alt="Hemat Bavary" class="author-img">
                             <div class="author-info">
-                                <h4>Hekmat Bavary</h4>
+                                <h4>Hemat Bavary</h4>
                                 <span> @ Vu Lounge</span>
                             </div>
                         </div>
@@ -595,7 +792,7 @@
                     </div>
                     <!-- Set 2 (Duplicate) -->
                     <div class="testimonial-card">
-                        <p class="testimonial-text">"Anj and The Social Circle have completely revoked our brand
+                        <p class="testimonial-text">"Anj and The Social Circle have completely revamped our brand
                             presence. The results speak for themselves. Highly recommended!"</p>
                         <div class="testimonial-author">
                             <img src="assets/brands/nova.jpg" alt="Hemat Bavary" class="author-img">
@@ -609,9 +806,9 @@
                         <p class="testimonial-text">"Professional, creative, and results-driven. Our lounge has never
                             been busier thanks to their incredible social strategies."</p>
                         <div class="testimonial-author">
-                            <img src="assets/brands/vu.jpg" alt="Hekmat Bavary" class="author-img">
+                            <img src="assets/brands/vu.jpg" alt="Hemat Bavary" class="author-img">
                             <div class="author-info">
-                                <h4>Hekmat Bavary</h4>
+                                <h4>Hemat Bavary</h4>
                                 <span> @ Vu Lounge</span>
                             </div>
                         </div>
@@ -629,7 +826,7 @@
                     </div>
                     <!-- Set 3 (Duplicate) -->
                     <div class="testimonial-card">
-                        <p class="testimonial-text">"Anj and The Social Circle have completely revoked our brand
+                        <p class="testimonial-text">"Anj and The Social Circle have completely revamped our brand
                             presence. The results speak for themselves. Highly recommended!"</p>
                         <div class="testimonial-author">
                             <img src="assets/brands/nova.jpg" alt="Hemat Bavary" class="author-img">
@@ -643,9 +840,9 @@
                         <p class="testimonial-text">"Professional, creative, and results-driven. Our lounge has never
                             been busier thanks to their incredible social strategies."</p>
                         <div class="testimonial-author">
-                            <img src="assets/brands/vu.jpg" alt="Hekmat Bavary" class="author-img">
+                            <img src="assets/brands/vu.jpg" alt="Hemat Bavary" class="author-img">
                             <div class="author-info">
-                                <h4>Hekmat Bavary</h4>
+                                <h4>Hemat Bavary</h4>
                                 <span> @ Vu Lounge</span>
                             </div>
                         </div>
@@ -926,7 +1123,7 @@
                     <div class="package-header">
                         <span class="package-name">Starter</span>
                         <h3 class="package-title">Brand Awareness</h3>
-                        <div class="package-price">£2,000<span class="period">/month</span></div>
+
                     </div>
                     <div class="package-body">
                         <ul class="package-list">
@@ -936,7 +1133,7 @@
                             <li><ion-icon name="checkmark-circle"></ion-icon> Caption writing + Hashtags</li>
                             <li><ion-icon name="checkmark-circle"></ion-icon> Monthly Performance Summary</li>
                         </ul>
-                        <a href="#contact" class="btn btn-primary full-width">Get Started</a>
+                        <a href="#contact" class="btn btn-primary full-width">Enquire Now</a>
                     </div>
                 </div>
 
@@ -946,7 +1143,7 @@
                     <div class="package-header">
                         <span class="package-name">Growth Package</span>
                         <h3 class="package-title">Scale & Engage</h3>
-                        <div class="package-price">£2,750<span class="period">/month</span></div>
+
                     </div>
                     <div class="package-body">
                         <ul class="package-list">
@@ -956,7 +1153,7 @@
                             <li><ion-icon name="checkmark-circle"></ion-icon> Ad Set up + Management</li>
                             <li><ion-icon name="checkmark-circle"></ion-icon> Dedicated WhatsApp Group</li>
                         </ul>
-                        <a href="#contact" class="btn btn-primary full-width">Get Started</a>
+                        <a href="#contact" class="btn btn-primary full-width">Enquire Now</a>
                     </div>
                 </div>
 
@@ -965,7 +1162,7 @@
                     <div class="package-header">
                         <span class="package-name">Premium Package</span>
                         <h3 class="package-title">Market Dominance</h3>
-                        <div class="package-price">£3,500<span class="period">/month</span></div>
+
                     </div>
                     <div class="package-body">
                         <ul class="package-list">
@@ -975,7 +1172,7 @@
                             <li><ion-icon name="checkmark-circle"></ion-icon> Fortnightly Strategy Calls</li>
                             <li><ion-icon name="checkmark-circle"></ion-icon> Monthly Analytics + Review</li>
                         </ul>
-                        <a href="#contact" class="btn btn-primary full-width">Get Started</a>
+                        <a href="mailto:admin@thesocialcircle.io" class="btn btn-primary full-width">Enquire Now</a>
                     </div>
                 </div>
             </div>
@@ -1001,21 +1198,18 @@
                         </div>
                         <div class="team-info">
                             <h3>Anj Baig</h3>
-                            <span class="team-role">Founder & CEO</span>
-                            <p class="team-desc">Visionary leader driving the agency's creative direction and growth.
-                            </p>
+                            <span class="team-role">Founder &amp; Director</span>
                         </div>
                     </div>
 
                     <!-- Shaan -->
                     <div class="team-card">
                         <div class="team-img-wrapper">
-                            <img src="assets/team/shaan.jpg" alt="Shaan" class="team-img">
+                            <img src="assets/team/shaan.jpg" alt="Shan" class="team-img">
                         </div>
                         <div class="team-info">
-                            <h3>Shaan</h3>
-                            <span class="team-role">idk</span>
-                            <p class="team-desc">Ensuring cinema-grade quality in every frame we produce.</p>
+                            <h3>Shan</h3>
+                            <span class="team-role">Co-Founder &amp; Head of Strategy</span>
                         </div>
                     </div>
 
@@ -1026,8 +1220,7 @@
                         </div>
                         <div class="team-info">
                             <h3>Suryansh</h3>
-                            <span class="team-role">idk</span>
-                            <p class="team-desc">Crafting data-backed strategies that guarantee viral growth.</p>
+                            <span class="team-role">Filmmaker &amp; Photographer</span>
                         </div>
                     </div>
 
@@ -1038,20 +1231,30 @@
                         </div>
                         <div class="team-info">
                             <h3>Tedj</h3>
-                            <span class="team-role">idk</span>
-                            <p class="team-desc">Bringing unique concepts to life with artistic flair.</p>
+                            <span class="team-role">Marketing &amp; Creative Director</span>
                         </div>
                     </div>
 
-                    <!-- Harshal Sharma -->
+                    <!-- Harshal -->
                     <div class="team-card">
                         <div class="team-img-wrapper">
-                            <img src="assets/team/harshal.jpg" alt="Harshal Sharma" class="team-img">
+                            <img src="assets/team/harshal.jpg" alt="Harshal" class="team-img">
                         </div>
                         <div class="team-info">
-                            <h3>Harshal Sharma</h3>
-                            <span class="team-role">idk</span>
-                            <p class="team-desc">Dedicated to ensuring seamless communication and results.</p>
+                            <h3>Harshal</h3>
+                            <span class="team-role">Social Media Manager</span>
+                        </div>
+                    </div>
+
+                    <!-- Raj -->
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="assets/team/Raj.jpeg" alt="Raj" class="team-img"
+                                style="object-position: center 35%;">
+                        </div>
+                        <div class="team-info">
+                            <h3>Raj</h3>
+                            <span class="team-role">Digital Operations Manager</span>
                         </div>
                     </div>
                 </div>
@@ -1059,182 +1262,92 @@
         </section>
     </div>
 
-    <!-- FAQ Section -->
-    <section class="faq-section" id="faq">
+    <!-- Contact / Strategy Call Section -->
+    <section class="contact-section" id="contact">
         <div class="container">
-            <div class="comparison-header-container" style="text-align: center; margin-bottom: 4rem;">
-                <span class="comparison-pill">FAQs</span>
-                <h2 class="comparison-title-large reveal">Questions? <span class="gradient-text"
-                        style="font-style: italic;">We've Got Answers</span></h2>
-                <p class="reveal" style="color: var(--text-muted); max-width: 700px; margin: 1.5rem auto;">
-                    Everything you need to know about working with The Social Circle.
-                </p>
-            </div>
 
-            <div class="faq-container reveal">
-                <!-- FAQ Item 1 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>How fast will I receive my content?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Our turnaround time depends on your package. Typically, you'll receive your first batch of
-                            content within 7-10 business days after our initial strategy session. Once we're in full
-                            swing, you'll get regular weekly or bi-weekly deliveries as outlined in your plan. Rush
-                            requests can be accommodated—just let us know!</p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 2 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>How do I request specific content or revisions?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>All our clients get access to a dedicated WhatsApp group (Growth & Premium packages) or
-                            direct communication channel. You can share ideas, reference videos, or request changes
-                            anytime. We offer unlimited revisions on most packages to ensure you're 100% satisfied with
-                            the final product.</p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 3 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>Why wouldn't I just hire my own in-house team?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Hiring an in-house team means salaries, benefits, equipment, training, and overhead—easily
-                            £60k+ per year for just one specialist. With The Social Circle, you get an entire team of
-                            experts (videographers, editors, strategists, designers) for a fraction of the cost. Plus,
-                            we bring 4+ years of experience, proven strategies, and a network of influencers that would
-                            take years to build internally.</p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 4 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>What if I'm not happy with the results?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Your satisfaction is our priority. We offer unlimited revisions on content to ensure it meets
-                            your vision. If you're not seeing the growth or engagement we promised, we'll adjust our
-                            strategy at no extra cost. Most packages are month-to-month, so there's no long-term
-                            lock-in—though we've never had a client leave after seeing our results!</p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 5 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>Do you offer trials or sample work before committing?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>We don't typically offer free trials, but we do provide case studies, portfolio examples, and
-                            client testimonials so you can see our proven track record. For serious inquiries, we can
-                            discuss a discounted first month or a pilot project to demonstrate our capabilities. Book a
-                            call with us to explore your options!</p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 6 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>What's included in social media management?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Full social media management includes content creation (reels, posts, stories), caption
-                            writing, hashtag research, posting schedules, community engagement (responding to
-                            comments/DMs), performance analytics, and monthly strategy reviews. On higher-tier packages,
-                            we also handle ad campaigns, influencer outreach, and creative direction.</p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 7 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>Can I cancel or pause my subscription?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Yes! Most of our packages are month-to-month with no long-term contracts. You can cancel or
-                            pause your subscription anytime with 30 days' notice. We're confident in our work, so we
-                            don't believe in locking clients into lengthy agreements. Your success keeps you with us,
-                            not a contract.</p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 8 -->
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>Which platforms do you specialize in?</h3>
-                        <div class="faq-icon">
-                            <ion-icon name="add-outline"></ion-icon>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <p>We specialize in Instagram, TikTok, and Facebook—the platforms where visual storytelling
-                            thrives. We also support YouTube Shorts, LinkedIn (for B2B clients), and emerging platforms.
-                            Our expertise lies in short-form video content, which is dominating all social media
-                            algorithms right now. If you need coverage on a specific platform, let's discuss it!</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CTA Below FAQ -->
-            <div class="faq-cta reveal" style="text-align: center; margin-top: 4rem;">
-                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Still have questions?</p>
-                <a href="#contact" class="btn btn-primary">
-                    <ion-icon name="chatbubbles-outline" style="margin-right: 0.5rem;"></ion-icon>
-                    Let's Talk
+            <!-- Header -->
+            <div class="contact-hero reveal">
+                <span class="comparison-pill">Get In Touch</span>
+                <h2 class="contact-headline">Ready to <em>Scale</em> With Us?</h2>
+                <p class="contact-subtext">Tell us about your goals and we'll outline exactly how we can help you
+                    achieve them.</p>
+                <a href="mailto:admin@thesocialcircle.io" class="contact-email-link">
+                    <ion-icon name="mail-outline"></ion-icon>
+                    admin@thesocialcircle.io
                 </a>
             </div>
+
+            <!-- Form Card -->
+            <div class="contact-form-card reveal">
+                <form id="strategy-form" class="contact-form" onsubmit="submitStrategyForm(event)">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Full Name <span class="required">*</span></label>
+                            <input type="text" name="fullName" required placeholder="Your full name" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Business Name <span class="required">*</span></label>
+                            <input type="text" name="businessName" required placeholder="Your business name"
+                                class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Email <span class="required">*</span></label>
+                            <input type="email" name="email" required placeholder="your@email.com" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" placeholder="+44 ..." class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Industry</label>
+                        <input type="text" name="industry" placeholder="e.g. Hospitality, Fitness, E-commerce..."
+                            class="form-input">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">What are you looking for?</label>
+                        <textarea name="message" rows="5" placeholder="Tell us about your brand and goals..."
+                            class="form-input form-textarea"></textarea>
+                    </div>
+
+                    <div class="form-submit-row">
+                        <button type="submit" class="btn btn-primary form-submit-btn">
+                            <ion-icon name="send-outline"></ion-icon>
+                            Book Your Strategy Call
+                        </button>
+                    </div>
+
+                </form>
+
+                <div id="form-success" class="form-success-msg" style="display:none;">
+                    <ion-icon name="checkmark-circle-outline"></ion-icon>
+                    <p>Message sent! We'll be in touch shortly.</p>
+                </div>
+            </div>
+
         </div>
     </section>
 
-    <!-- Call to Action / Contact -->
-    <section class="section" id="contact">
-        <div class="container">
-            <div class="contact-highlight reveal">
-                <h2>Ready to Join The Circle?</h2>
-                <p style="margin: 1.5rem auto; max-width: 600px; color: var(--text-muted);">
-                    We’d love to hear about your business, brand, or organization. Drop us an email or shoot us a DM.
-                </p>
-                <div class="flex flex-center" style="gap: 1.5rem; flex-wrap: wrap;">
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=admin@thesocialcircle.io&su=Deal%20Proposal&body=Hello%2C%0A%0A%5BYour%20Message%20to%20us%5D%0A%0ABest%20regards%2C%0AYour%20Name%0ACompany%20Name%0A%F0%9F%93%9E%20%2B44%20%5BPhone%20Number%5D%0A%F0%9F%93%A7email%40gmail.com"
-                        target="_blank" class="btn btn-primary">
-                        <ion-icon name="mail-outline" style="margin-right: 0.5rem"></ion-icon>
-                        admin@thesocialcircle.io
-                    </a>
-                    <a href="https://instagram.com/thesocialcirclex" class="btn btn-glass" target="_blank">
-                        <ion-icon name="logo-instagram" style="margin-right: 0.5rem"></ion-icon>
-                        @thesocialcirclex
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- Footer Section -->
+
+
+    <script>
+        function submitStrategyForm(e) {
+            e.preventDefault();
+            const d = new FormData(e.target);
+            const body = `Hi The Social Circle Team,%0A%0AName: ${encodeURIComponent(d.get('fullName'))}%0ABusiness: ${encodeURIComponent(d.get('businessName'))}%0APhone: ${encodeURIComponent(d.get('phone') || 'N/A')}%0AIndustry: ${encodeURIComponent(d.get('industry') || 'N/A')}%0A%0AMessage:%0A${encodeURIComponent(d.get('message') || '')}%0A%0ABest regards,%0A${encodeURIComponent(d.get('fullName'))}`;
+            window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=admin@thesocialcircle.io&su=Strategy%20Call%20Request%20from%20${encodeURIComponent(d.get('businessName'))}&body=${body}`, '_blank');
+            document.getElementById('strategy-form').style.display = 'none';
+            document.getElementById('form-success').style.display = 'block';
+        }
+    </script>
 
     <!-- Footer Section -->
     <footer class="footer-professional">
@@ -1298,7 +1411,7 @@
                     &copy; 2026 The Social Circle. All rights reserved.
                 </div>
                 <div class="legal-links">
-                    <span class="est">EST. MMXXIV</span>
+                    <span class="est">EST. MMXXII</span>
                 </div>
             </div>
         </div>
@@ -1331,71 +1444,113 @@
                 });
             });
 
-            // 2. Stacking Card Effect
-            // The scaling effect has been removed to ensure solid visibility and reliable stacking.
-            // CSS position: sticky handles the deck effect natively.
+            // 2. Stacking Card Effect (Premium GSAP Scale-Down)
+            const stackContainers = document.querySelectorAll('.f7-stack-container');
 
-            // 3. Disciplines Elliptical Arc Reveal (Business Style)
-            const arcItems = document.querySelectorAll('.discipline-item');
-            const totalItems = arcItems.length;
+            stackContainers.forEach(container => {
+                const cards = container.querySelectorAll('.f7-stack-card');
 
-            function positionItems(progress) {
-                const radiusX = window.innerWidth * 0.35;
-                const radiusY = window.innerHeight * 0.5;
-
-                arcItems.forEach((item, index) => {
-                    // Items are spread out by 25 degrees for a smooth arc
-                    const itemAngleOffset = (index - (totalItems - 1) * progress) * 25;
-                    const rad = (itemAngleOffset * Math.PI) / 180;
-
-                    const x = Math.cos(rad) * radiusX + (window.innerWidth * 0.4);
-                    const y = Math.sin(rad) * radiusY;
-
-                    // Opacity & Active state based on vertical distance
-                    let opacity = 0.1;
-                    let scale = 0.8;
-                    const normalizedY = Math.abs(y) / radiusY;
-
-                    if (normalizedY < 0.15) {
-                        opacity = 1;
-                        scale = 1.2;
-                        item.classList.add('active');
-                    } else if (normalizedY < 0.7) {
-                        opacity = 1 - (normalizedY - 0.15) / 0.55;
-                        scale = 1.2 - (normalizedY * 0.4);
-                        item.classList.remove('active');
-                    } else {
-                        item.classList.remove('active');
+                cards.forEach((card, index) => {
+                    // Don't scale the last card in the stack
+                    if (index !== cards.length - 1) {
+                        gsap.to(card, {
+                            scale: 0.92,
+                            opacity: 0.5,
+                            scrollTrigger: {
+                                trigger: cards[index + 1], // Start when the NEXT card hits the top
+                                start: 'top bottom',
+                                end: 'top top',
+                                scrub: true,
+                                invalidateOnRefresh: true
+                            }
+                        });
                     }
+                });
+            });
 
-                    gsap.to(item, {
-                        x: x,
-                        y: y,
-                        scale: scale,
-                        opacity: opacity,
-                        duration: 0.2,
-                        overwrite: true,
-                        ease: "power2.out"
+            // 3. Case Studies Interactive Pile
+            const csCards = document.querySelectorAll('.cs-accordion-card');
+            csCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    // Remove active class from all
+                    csCards.forEach(c => c.classList.remove('active'));
+                    // Add active class to clicked
+                    card.classList.add('active');
+                });
+            });
+
+            // 4. Disciplines Cinematic Hover Reveal
+            const cineItems = document.querySelectorAll('.service-cine-item');
+            const descDisplay = document.getElementById('service-desc-display');
+            const bgGlow = document.querySelector('.discipline-bg-glow');
+
+            cineItems.forEach((item) => {
+                // Initialize default active
+                if (item.classList.contains('active')) {
+                    updateDisplay(item);
+                }
+
+                item.addEventListener('mouseenter', () => {
+                    // Remove active from all
+                    cineItems.forEach(el => el.classList.remove('active'));
+                    // Add active to hovered
+                    item.classList.add('active');
+
+                    updateDisplay(item);
+                });
+            });
+
+            function updateDisplay(item) {
+                const title = item.getAttribute('data-title');
+                const desc = item.getAttribute('data-desc');
+
+                // Subtle fade out, update, fade in
+                descDisplay.classList.add('fade-out');
+
+                setTimeout(() => {
+                    descDisplay.innerHTML = `
+                        <h2 class="f7-h2" style="color: #fff; line-height: 1.1; font-size: clamp(2.5rem, 4vw, 3.5rem); margin-bottom: 1rem;">${title}</h2>
+                        <p class="f7-arc-intro" style="margin-top: 1rem;">${desc}</p>
+                    `;
+                    descDisplay.classList.remove('fade-out');
+                }, 200);
+
+                // Change glow color based on index
+                const colors = [
+                    'rgba(124, 58, 237, 0.15)', // Purple
+                    'rgba(59, 130, 246, 0.15)', // Blue
+                    'rgba(249, 115, 22, 0.15)', // Orange
+                    'rgba(16, 185, 129, 0.15)', // Green
+                    'rgba(236, 72, 153, 0.15)'  // Pink
+                ];
+                const index = parseInt(item.getAttribute('data-index') || 0);
+                if (bgGlow) {
+                    bgGlow.style.background = `radial-gradient(circle, ${colors[index]} 0%, transparent 70%)`;
+                }
+            }
+
+
+            // 5. Mobile Menu Toggle
+            const mobileMenuBtn = document.querySelector('.mobile-menu-toggle');
+            const floatingNav = document.querySelector('.floating-nav');
+            if (mobileMenuBtn && floatingNav) {
+                const menuIcon = mobileMenuBtn.querySelector('ion-icon');
+                mobileMenuBtn.addEventListener('click', () => {
+                    const open = floatingNav.classList.toggle('mobile-active');
+                    if (menuIcon) menuIcon.setAttribute('name', open ? 'close-outline' : 'menu-outline');
+                });
+
+                // Close the menu when a nav link is tapped
+                floatingNav.querySelectorAll('.nav-links-group a, .nav-cta-btn').forEach(link => {
+                    link.addEventListener('click', () => {
+                        floatingNav.classList.remove('mobile-active');
+                        if (menuIcon) menuIcon.setAttribute('name', 'menu-outline');
                     });
                 });
             }
 
-            ScrollTrigger.create({
-                trigger: "#disciplines",
-                start: "top top",
-                end: "bottom bottom",
-                scrub: 1.2,
-                onUpdate: (self) => positionItems(self.progress)
-            });
 
-            positionItems(0);
-
-            window.addEventListener('resize', () => {
-                positionItems(ScrollTrigger.getById('disciplines')?.progress || 0);
-            });
-
-
-            // 4. Stats Counters
+            // 6. Stats Counters
             const animateCounter = (id, endValue) => {
                 gsap.to(id, {
                     innerText: endValue,
@@ -1409,8 +1564,8 @@
             };
 
             animateCounter('#stat-reach', 500);
-            animateCounter('#stat-partners', 20);
-            animateCounter('#stat-lift', 300);
+            animateCounter('#stat-partners', 300);
+            animateCounter('#stat-lift', 100);
 
             // 5. Refined Video Reveal (3-Column Grid)
             gsap.from('.f7-v-card', {
@@ -1441,6 +1596,99 @@
                     ease: 'power3.out'
                 });
             });
+
+            // 7. Smart Floating Nav — hide on scroll down, reveal on scroll up
+            (function () {
+                const navContainer = document.querySelector('.floating-nav-container');
+                if (!navContainer) return;
+
+                let lastScroll = window.pageYOffset;
+                let ticking = false;
+                const DELTA = 8; // ignore micro-jitters for a calm, deliberate feel
+
+                function onScroll() {
+                    const current = window.pageYOffset;
+
+                    // Add a subtle "scrolled" style once we leave the very top
+                    navContainer.classList.toggle('nav-scrolled', current > 40);
+
+                    // Don't react to tiny movements
+                    if (Math.abs(current - lastScroll) < DELTA) {
+                        ticking = false;
+                        return;
+                    }
+
+                    // Near the very top: always show the full nav
+                    if (current <= 140) {
+                        navContainer.classList.remove('nav-collapsed');
+                    } else if (current > lastScroll) {
+                        // Scrolling DOWN — collapse to just the logo circle
+                        // (but not while the mobile menu is open)
+                        if (!floatingNav || !floatingNav.classList.contains('mobile-active')) {
+                            navContainer.classList.add('nav-collapsed');
+                        }
+                    } else {
+                        // Scrolling UP — expand back to the full nav
+                        navContainer.classList.remove('nav-collapsed');
+                    }
+
+                    lastScroll = current <= 0 ? 0 : current;
+                    ticking = false;
+                }
+
+                window.addEventListener('scroll', () => {
+                    if (!ticking) {
+                        window.requestAnimationFrame(onScroll);
+                        ticking = true;
+                    }
+                }, { passive: true });
+            })();
+
+            // 8. Disciplines — inject per-item descriptions (used on mobile),
+            //    and drive the active state from scroll on desktop so the pinned
+            //    section feels intentional rather than a long dead-scroll.
+            (function () {
+                if (!cineItems.length) return;
+
+                // Inject each description once so mobile users can read them inline
+                cineItems.forEach(item => {
+                    if (item.querySelector('.sc-desc')) return;
+                    const desc = item.getAttribute('data-desc');
+                    if (!desc) return;
+                    const p = document.createElement('p');
+                    p.className = 'sc-desc';
+                    p.innerHTML = desc;
+                    item.appendChild(p);
+                });
+
+                const setActive = (item) => {
+                    if (item.classList.contains('active')) return;
+                    cineItems.forEach(el => el.classList.remove('active'));
+                    item.classList.add('active');
+                    updateDisplay(item);
+                };
+
+                // Desktop only: progress through services as the section scrolls
+                gsap.matchMedia().add('(min-width: 993px)', () => {
+                    const trigger = ScrollTrigger.create({
+                        trigger: '.f7-arc-section',
+                        start: 'top top',
+                        end: 'bottom bottom',
+                        onUpdate: (self) => {
+                            const idx = Math.min(
+                                cineItems.length - 1,
+                                Math.floor(self.progress * cineItems.length)
+                            );
+                            setActive(cineItems[idx]);
+                        }
+                    });
+                    return () => trigger.kill();
+                });
+            })();
+
+            // Ensure ScrollTrigger recalculates once fonts/videos settle
+            window.addEventListener('load', () => ScrollTrigger.refresh());
+
         });
     </script>
 </body>
