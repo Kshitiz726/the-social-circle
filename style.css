@@ -5266,6 +5266,14 @@ ul {
   line-height: 1.7;
 }
 
+/* Email + WhatsApp sit side by side, stacking on narrow screens. */
+.contact-channels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
 .contact-email-link {
   display: inline-flex;
   align-items: center;
