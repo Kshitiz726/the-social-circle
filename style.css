@@ -956,12 +956,12 @@ section[id],
 
 .cine-card .media-bg::after {
   background:
-    linear-gradient(180deg, rgba(5, 5, 5, 0.72) 0%, rgba(5, 5, 5, 0.5) 45%, rgba(5, 5, 5, 0.9) 100%);
+    linear-gradient(180deg, rgba(5, 5, 5, 0.6) 0%, rgba(5, 5, 5, 0.35) 45%, rgba(5, 5, 5, 0.85) 100%);
 }
 
 @media (max-width: 900px) {
   .cine-card .media-bg::after {
-    background: rgba(5, 5, 5, 0.8);
+    background: rgba(5, 5, 5, 0.7);
   }
 }
 

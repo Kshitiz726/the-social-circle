@@ -78,6 +78,15 @@
     let scrolling = false;
     let idleTimer;
 
+    // Phones show a still instead of the card video: use a portrait frame there
+    const cardVideos = lazy.filter((v) => v.dataset.posterMobile);
+    cardVideos.forEach((v) => { v.dataset.posterDesktop = v.getAttribute('poster'); });
+    const setPosters = () => cardVideos.forEach((v) => {
+      v.poster = isDesktop.matches ? v.dataset.posterDesktop : v.dataset.posterMobile;
+    });
+    setPosters();
+    isDesktop.addEventListener('change', setPosters);
+
     if (reduceMotion) {
       if (hero) hero.pause();
       return () => {};
