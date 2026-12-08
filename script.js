@@ -62,37 +62,77 @@
     items.forEach((el) => io.observe(el));
   }
 
-  /* ---------- Videos: load and play only while on screen ---------- */
+  /* ---------- Videos ----------
+     Smooth scrolling comes first: videos only play while they are properly on
+     screen, and they hold still while the page is actually moving, resuming a
+     moment after scrolling stops. Decoding video mid-scroll is what caused lag. */
   function initVideos() {
-    const videos = $$('video[data-lazy-video]');
-    if (!('IntersectionObserver' in window)) {
-      videos.forEach((v) => { v.preload = 'auto'; v.play().catch(() => {}); });
-      return;
+    const hero = $('.hero video');
+    const lazy = $$('video[data-lazy-video]');
+    const inView = new Set();
+    const toLoad = new Set();
+    const loadQueued = () => {
+      toLoad.forEach((v) => { v.preload = "auto"; v.load(); });
+      toLoad.clear();
+    };
+    let scrolling = false;
+    let idleTimer;
+
+    if (reduceMotion) {
+      if (hero) hero.pause();
+      return () => {};
     }
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(({ target: video, isIntersecting }) => {
-        // Phones and tablets show the poster for the full-bleed card backgrounds
-        // instead of decoding several videos at once.
-        const posterOnly = video.closest('.cine-card') && !isDesktop.matches;
-        if (isIntersecting && !posterOnly) {
-          if (video.preload !== 'auto') { video.preload = 'auto'; video.load(); }
-          if (!reduceMotion) video.play().catch(() => {});
-        } else {
-          video.pause();
+
+    const posterOnly = (v) => v.closest('.cine-card') && !isDesktop.matches;
+    const playVisible = () => inView.forEach((v) => {
+      if (!posterOnly(v)) v.play().catch(() => {});
+    });
+
+    if (!('IntersectionObserver' in window)) {
+      lazy.forEach((v) => { v.preload = 'auto'; v.play().catch(() => {}); });
+      return () => {};
+    }
+
+    // Start downloading a little before a video arrives.
+    const preloader = new IntersectionObserver((entries) => {
+      entries.forEach(({ target: v, isIntersecting }) => {
+        if (isIntersecting && !posterOnly(v)) {
+          preloader.unobserve(v);
+          toLoad.add(v);
+          if (!scrolling) loadQueued();
         }
       });
-    }, { rootMargin: '200px 0px' });
-    videos.forEach((v) => io.observe(v));
+    }, { rootMargin: '600px 0px' });
+    lazy.forEach((v) => preloader.observe(v));
 
-    // The hero autoplays; stop it once it's off screen to save battery.
-    const hero = $('.hero video');
-    if (hero) {
-      if (reduceMotion) hero.pause();
-      new IntersectionObserver(([e]) => {
-        if (e.isIntersecting && !reduceMotion) hero.play().catch(() => {});
-        else hero.pause();
-      }).observe(hero);
-    }
+    // Track which videos are clearly visible.
+    const watcher = new IntersectionObserver((entries) => {
+      entries.forEach(({ target: v, intersectionRatio }) => {
+        if (intersectionRatio >= 0.35) {
+          inView.add(v);
+          if (!scrolling && !posterOnly(v)) v.play().catch(() => {});
+        } else {
+          inView.delete(v);
+          v.pause();
+        }
+      });
+    }, { threshold: [0, 0.35] });
+    lazy.forEach((v) => watcher.observe(v));
+    if (hero) watcher.observe(hero);
+
+    // Called on every scroll frame by the shared scroll loop.
+    return () => {
+      if (!scrolling) {
+        scrolling = true;
+        inView.forEach((v) => v.pause());
+      }
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(() => {
+        scrolling = false;
+        loadQueued();
+        playVisible();
+      }, 180);
+    };
   }
 
   /* ---------- Client logo marquee: duplicate the set for a seamless loop ---------- */
@@ -307,12 +347,12 @@
     initMarquee();
     initTestimonials();
     initReveal();
-    initVideos();
     initCaseStudies();
     initCounters();
     initForm();
     initAssistant();
 
+    const onVideoScroll = initVideos();
     const onScrollFns = [initNav(), initDisciplines(), initStacks()];
     let ticking = false;
     const update = () => {
@@ -322,7 +362,7 @@
     const request = () => {
       if (!ticking) { ticking = true; requestAnimationFrame(update); }
     };
-    window.addEventListener('scroll', request, { passive: true });
+    window.addEventListener('scroll', () => { onVideoScroll(); request(); }, { passive: true });
     window.addEventListener('resize', request);
     isDesktop.addEventListener('change', request);
     update();
