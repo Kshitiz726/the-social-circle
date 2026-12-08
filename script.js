@@ -105,22 +105,34 @@
     });
   }
 
-  /* ---------- Case studies accordion ---------- */
+  /* ---------- Case studies: tabs ---------- */
   function initCaseStudies() {
-    const cards = $$('.cs-card');
-    cards.forEach((card) => {
-      $('.cs-tab', card).addEventListener('click', () => {
-        const wasActive = card.classList.contains('is-active');
-        // Desktop always keeps one card open; on mobile a tap can close it.
-        if (wasActive && isDesktop.matches) return;
-        cards.forEach((c) => {
-          c.classList.remove('is-active');
-          $('.cs-tab', c).setAttribute('aria-expanded', 'false');
-        });
-        if (!wasActive || isDesktop.matches) {
-          card.classList.add('is-active');
-          $('.cs-tab', card).setAttribute('aria-expanded', 'true');
-        }
+    const tabs = $$('.cs-tab');
+    const select = (tab, focus) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(t.getAttribute('aria-controls'));
+        panel.hidden = !on;
+        panel.classList.toggle('is-active', on);
+      });
+      if (focus) tab.focus();
+      // keep the chosen tab in view when the tab row scrolls sideways on phones
+      const row = tab.parentElement;
+      if (row.scrollWidth > row.clientWidth) {
+        row.scrollTo({ left: tab.offsetLeft - row.clientWidth / 2 + tab.offsetWidth / 2, behavior: reduceMotion ? 'auto' : 'smooth' });
+      }
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      tab.addEventListener('keydown', (e) => {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (e.key === 'Home') select(tabs[0], true);
+        else if (e.key === 'End') select(tabs[tabs.length - 1], true);
+        else if (step) select(tabs[(i + step + tabs.length) % tabs.length], true);
+        else return;
+        e.preventDefault();
       });
     });
   }

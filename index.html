@@ -110,138 +110,115 @@
                     <p class="lead">A look inside the work we've done and the growth we've delivered.</p>
                 </header>
 
-                <div class="cs-accordion" data-reveal>
-                    <!-- Big Juicy Burgers -->
-                    <article class="cs-card is-active">
-                        <button class="cs-tab" type="button" aria-expanded="true" aria-controls="cs-bjb">
-                            <img class="cs-tab-logo" src="assets/brands/bjb.jpg" alt="" width="40" height="40" loading="lazy">
-                            <span class="cs-tab-name">Big Juicy Burgers</span>
-                            <ion-icon class="cs-tab-chevron" name="chevron-down"></ion-icon>
+                <div class="cs" data-reveal>
+                    <div class="cs-tabs" role="tablist" aria-label="Case studies">
+                        <button class="cs-tab" type="button" role="tab" id="tab-bjb" aria-controls="cs-bjb" aria-selected="true">
+                            <img src="assets/brands/bjb.jpg" alt="" width="32" height="32" loading="lazy">
+                            <span>Big Juicy Burgers</span>
                         </button>
-                        <div class="cs-panel" id="cs-bjb">
-                            <div class="cs-content">
-                                <div class="cs-top">
-                                    <div class="cs-brand">
-                                        <img src="assets/brands/bjb.jpg" alt="Big Juicy Burgers" width="54" height="54" loading="lazy">
-                                        <div>
-                                            <h3>Big Juicy Burgers</h3>
-                                            <span class="cs-industry">Food &amp; Hospitality</span>
-                                        </div>
-                                    </div>
+                        <button class="cs-tab" type="button" role="tab" id="tab-nova" aria-controls="cs-nova" aria-selected="false" tabindex="-1">
+                            <img src="assets/brands/nova.jpg" alt="" width="32" height="32" loading="lazy">
+                            <span>Nova</span>
+                        </button>
+                        <button class="cs-tab" type="button" role="tab" id="tab-vu" aria-controls="cs-vu" aria-selected="false" tabindex="-1">
+                            <img src="assets/brands/vu.jpg" alt="" width="32" height="32" loading="lazy">
+                            <span>Vu Lounge</span>
+                        </button>
+                        <button class="cs-tab" type="button" role="tab" id="tab-nexgen" aria-controls="cs-nexgen" aria-selected="false" tabindex="-1">
+                            <img src="assets/brands/nexgen_protection.jpg" alt="" width="32" height="32" loading="lazy">
+                            <span>NexGen Protection</span>
+                        </button>
+                    </div>
+                    <div class="cs-panels">
+                        <article class="cs-panel is-active" role="tabpanel" id="cs-bjb" aria-labelledby="tab-bjb">
+                            <div class="cs-main">
+                                <div class="cs-meta">
                                     <span class="cs-tag">Content + Social</span>
+                                    <span class="cs-industry">Food &amp; Hospitality</span>
                                 </div>
+                                <h3 class="cs-name">Big Juicy Burgers</h3>
                                 <p class="cs-summary">BJB came to us with zero social media presence and a brand that deserved to go viral. We built their entire digital identity from the ground up, from cinematic Reels to a full-funnel content strategy.</p>
-                                <div class="cs-stats">
-                                    <div class="cs-stat"><strong>4.2M+</strong><span>Total Reach</span></div>
-                                    <div class="cs-stat"><strong>380%</strong><span>Engagement Growth</span></div>
-                                    <div class="cs-stat"><strong>3 mo.</strong><span>Time to Results</span></div>
-                                </div>
                                 <blockquote class="cs-quote">
-                                    <p>"Big Juicy Burgers is all over the feed now! Anj Baig knows exactly how to make food go viral."</p>
-                                    <cite>Imran Iqbal, Founder @ Big Juicy Burgers</cite>
+                                    <p>&ldquo;Big Juicy Burgers is all over the feed now! Anj Baig knows exactly how to make food go viral.&rdquo;</p>
+                                    <footer>
+                                        <img src="assets/brands/bjb.jpg" alt="" width="40" height="40" loading="lazy">
+                                        <div><strong>Imran Iqbal</strong><span>Founder, Big Juicy Burgers</span></div>
+                                    </footer>
                                 </blockquote>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- Nova -->
-                    <article class="cs-card">
-                        <button class="cs-tab" type="button" aria-expanded="false" aria-controls="cs-nova">
-                            <img class="cs-tab-logo" src="assets/brands/nova.jpg" alt="" width="40" height="40" loading="lazy">
-                            <span class="cs-tab-name">Nova</span>
-                            <ion-icon class="cs-tab-chevron" name="chevron-down"></ion-icon>
-                        </button>
-                        <div class="cs-panel" id="cs-nova">
-                            <div class="cs-content">
-                                <div class="cs-top">
-                                    <div class="cs-brand">
-                                        <img src="assets/brands/nova.jpg" alt="Nova" width="54" height="54" loading="lazy">
-                                        <div>
-                                            <h3>Nova</h3>
-                                            <span class="cs-industry">Hospitality &amp; Events</span>
-                                        </div>
-                                    </div>
+                            <dl class="cs-metrics">
+                                <div class="cs-metric"><dt>Total reach</dt><dd>4.2M+</dd></div>
+                                <div class="cs-metric"><dt>Engagement growth</dt><dd>380%</dd></div>
+                                <div class="cs-metric"><dt>Time to results</dt><dd>3 mo.</dd></div>
+                            </dl>
+                        </article>
+                        <article class="cs-panel" role="tabpanel" id="cs-nova" aria-labelledby="tab-nova" hidden>
+                            <div class="cs-main">
+                                <div class="cs-meta">
                                     <span class="cs-tag">Brand Strategy</span>
+                                    <span class="cs-industry">Hospitality &amp; Events</span>
                                 </div>
+                                <h3 class="cs-name">Nova</h3>
                                 <p class="cs-summary">Nova needed a brand overhaul to compete in a saturated London market. We repositioned their identity, rebuilt their content pipeline, and launched a paid media campaign that drove record footfall.</p>
-                                <div class="cs-stats">
-                                    <div class="cs-stat"><strong>210%</strong><span>Follower Growth</span></div>
-                                    <div class="cs-stat"><strong>£18k</strong><span>Revenue Attributed</span></div>
-                                    <div class="cs-stat"><strong>6 mo.</strong><span>Campaign Duration</span></div>
-                                </div>
                                 <blockquote class="cs-quote">
-                                    <p>"Anj and The Social Circle have completely revamped our brand presence. The results speak for themselves."</p>
-                                    <cite>Hemat Bavary, Director @ Nova</cite>
+                                    <p>&ldquo;Anj and The Social Circle have completely revamped our brand presence. The results speak for themselves.&rdquo;</p>
+                                    <footer>
+                                        <img src="assets/brands/nova.jpg" alt="" width="40" height="40" loading="lazy">
+                                        <div><strong>Hemat Bavary</strong><span>Director, Nova</span></div>
+                                    </footer>
                                 </blockquote>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- Vu Lounge -->
-                    <article class="cs-card">
-                        <button class="cs-tab" type="button" aria-expanded="false" aria-controls="cs-vu">
-                            <img class="cs-tab-logo" src="assets/brands/vu.jpg" alt="" width="40" height="40" loading="lazy">
-                            <span class="cs-tab-name">Vu Lounge</span>
-                            <ion-icon class="cs-tab-chevron" name="chevron-down"></ion-icon>
-                        </button>
-                        <div class="cs-panel" id="cs-vu">
-                            <div class="cs-content">
-                                <div class="cs-top">
-                                    <div class="cs-brand">
-                                        <img src="assets/brands/vu.jpg" alt="Vu Lounge" width="54" height="54" loading="lazy">
-                                        <div>
-                                            <h3>Vu Lounge</h3>
-                                            <span class="cs-industry">Luxury Venues</span>
-                                        </div>
-                                    </div>
+                            <dl class="cs-metrics">
+                                <div class="cs-metric"><dt>Follower growth</dt><dd>210%</dd></div>
+                                <div class="cs-metric"><dt>Revenue attributed</dt><dd>£18k</dd></div>
+                                <div class="cs-metric"><dt>Campaign duration</dt><dd>6 mo.</dd></div>
+                            </dl>
+                        </article>
+                        <article class="cs-panel" role="tabpanel" id="cs-vu" aria-labelledby="tab-vu" hidden>
+                            <div class="cs-main">
+                                <div class="cs-meta">
                                     <span class="cs-tag">Paid Media + SMM</span>
+                                    <span class="cs-industry">Luxury Venues</span>
                                 </div>
+                                <h3 class="cs-name">Vu Lounge</h3>
                                 <p class="cs-summary">A premium venue with a premium problem: they weren't reaching the right audience. We deployed a hyper-targeted paid media strategy on Meta combined with cinematic social content that elevated the brand's status.</p>
-                                <div class="cs-stats">
-                                    <div class="cs-stat"><strong>5x</strong><span>Ad ROAS</span></div>
-                                    <div class="cs-stat"><strong>90%</strong><span>Booking Increase</span></div>
-                                    <div class="cs-stat"><strong>£12k</strong><span>Spend Managed</span></div>
-                                </div>
                                 <blockquote class="cs-quote">
-                                    <p>"Professional, creative, and results-driven. Our lounge has never been busier thanks to their incredible social strategies."</p>
-                                    <cite>Hemat Bavary, Owner @ Vu Lounge</cite>
+                                    <p>&ldquo;Professional, creative, and results-driven. Our lounge has never been busier thanks to their incredible social strategies.&rdquo;</p>
+                                    <footer>
+                                        <img src="assets/brands/vu.jpg" alt="" width="40" height="40" loading="lazy">
+                                        <div><strong>Hemat Bavary</strong><span>Owner, Vu Lounge</span></div>
+                                    </footer>
                                 </blockquote>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- NexGen Protection -->
-                    <article class="cs-card">
-                        <button class="cs-tab" type="button" aria-expanded="false" aria-controls="cs-nexgen">
-                            <img class="cs-tab-logo" src="assets/brands/nexgen_protection.jpg" alt="" width="40" height="40" loading="lazy">
-                            <span class="cs-tab-name">NexGen Protection</span>
-                            <ion-icon class="cs-tab-chevron" name="chevron-down"></ion-icon>
-                        </button>
-                        <div class="cs-panel" id="cs-nexgen">
-                            <div class="cs-content">
-                                <div class="cs-top">
-                                    <div class="cs-brand">
-                                        <img src="assets/brands/nexgen_protection.jpg" alt="NexGen Protection" width="54" height="54" loading="lazy">
-                                        <div>
-                                            <h3>NexGen Protection</h3>
-                                            <span class="cs-industry">Security &amp; B2B</span>
-                                        </div>
-                                    </div>
+                            <dl class="cs-metrics">
+                                <div class="cs-metric"><dt>Ad ROAS</dt><dd>5x</dd></div>
+                                <div class="cs-metric"><dt>Booking increase</dt><dd>90%</dd></div>
+                                <div class="cs-metric"><dt>Spend managed</dt><dd>£12k</dd></div>
+                            </dl>
+                        </article>
+                        <article class="cs-panel" role="tabpanel" id="cs-nexgen" aria-labelledby="tab-nexgen" hidden>
+                            <div class="cs-main">
+                                <div class="cs-meta">
                                     <span class="cs-tag">Influencer + Content</span>
+                                    <span class="cs-industry">Security &amp; B2B</span>
                                 </div>
+                                <h3 class="cs-name">NexGen Protection</h3>
                                 <p class="cs-summary">NexGen needed to build trust in a niche B2B market. We crafted authoritative long-form content, brokered influencer partnerships in the security space, and ran targeted LinkedIn and Meta campaigns.</p>
-                                <div class="cs-stats">
-                                    <div class="cs-stat"><strong>3.1M+</strong><span>Campaign Reach</span></div>
-                                    <div class="cs-stat"><strong>40+</strong><span>New B2B Leads</span></div>
-                                    <div class="cs-stat"><strong>6 mo.</strong><span>Retainer</span></div>
-                                </div>
                                 <blockquote class="cs-quote">
-                                    <p>"Our digital footprint has expanded massively. NexGen is now reaching exactly who we want thanks to Anj."</p>
-                                    <cite>Aman, CEO @ NexGen Protection</cite>
+                                    <p>&ldquo;Our digital footprint has expanded massively. NexGen is now reaching exactly who we want thanks to Anj.&rdquo;</p>
+                                    <footer>
+                                        <img src="assets/brands/nexgen_protection.jpg" alt="" width="40" height="40" loading="lazy">
+                                        <div><strong>Aman</strong><span>CEO, NexGen Protection</span></div>
+                                    </footer>
                                 </blockquote>
                             </div>
-                        </div>
-                    </article>
+                            <dl class="cs-metrics">
+                                <div class="cs-metric"><dt>Campaign reach</dt><dd>3.1M+</dd></div>
+                                <div class="cs-metric"><dt>New B2B leads</dt><dd>40+</dd></div>
+                                <div class="cs-metric"><dt>Retainer</dt><dd>6 mo.</dd></div>
+                            </dl>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
